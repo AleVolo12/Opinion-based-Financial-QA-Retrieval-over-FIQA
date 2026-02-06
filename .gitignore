@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyTerrier / Terrier indexes (adjust name if needed)
+*.properties
+*.log
+*.gz
+*.bz2
+*.data
+*.idx
+fiqa_index/
+index/
+indexes/
+
+# Jupyter (if you ever add notebooks)
+.ipynb_checkpoints/
